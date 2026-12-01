@@ -11,8 +11,8 @@ files:
   notebook: 
   notes: 
   additional_files:
-    - name: 
-      link: 
+    - name: Rasmussen and Williams. Gaussian Processes for Machine Learning.
+      link: https://search.library.berkeley.edu/discovery/fulldisplay?docid=cdi_mit_books_10_7551_mitpress_3206_001_0001&context=PC&vid=01UCS_BER:UCB&lang=en&search_scope=DN_and_CI&adaptor=Primo%20Central&tab=Default_UCLibrarySearch&query=any,contains,rasmussen%20williams%20gaussian%20processes&offset=0
     - name:
       link:
 recording: 
