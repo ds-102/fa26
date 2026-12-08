@@ -1,6 +1,6 @@
 ---
 published: true
-title: "Course Wrap Up"
+title: "Course Wrap Up and AMA"
 presented_by: Alexander Strang
 date: 2026-12-03
 files:
