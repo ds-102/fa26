@@ -5,9 +5,6 @@ nav_order: 2
 description: The course syllabus
 ---
 
-{: .warning }
-⚠️ This content is subject to change while this banner is present.
-
 # Syllabus
 {:.no_toc}
 
